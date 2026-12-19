@@ -1,0 +1,145 @@
+@import url('https://googleapis.com');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+img {
+  display: block;
+  margin-top: 1.5rem; 
+}
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+}
+#indice{
+  background-color: #09090b; 
+  padding: 16px 32px;
+  border-bottom: 4px solid #ff007f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#indice ul{
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+#indice a{
+  display: inline-block;
+  padding:  10px 20px;
+  background-color: #1f1f23;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  border: 2px solid #ff007f;
+  box-shadow: 4px 4px 2px #ff007f;
+  transition: all 0.15s ease;
+}
+#indice a:hover{
+  background-color: #ff007f;
+  color: #09090b;
+  box-shadow: 4px 4px 2px  #facc15;
+  transform: translate(-2px,-2px);
+}
+#historias h1{
+  color: #facc15;
+  
+}
+#historias h3{
+  color: #ff007f;
+}
+
+#Indice_bandas{
+  background-color: #09090b; 
+  padding: 12px 26px;
+  border-bottom: 4px solid #ff007f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#Indice_bandas ul{
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+#Indice_bandas a{
+  display: inline-block;
+  padding:  10px 20px;
+  background-color: #1f1f23;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  border: 2px solid #ff007f;
+  box-shadow: 4px 4px 2px #ff007f;
+  transition: all 0.15s ease;
+
+}
+#Indice_bandas a:hover{
+  background-color: #ff007f;
+  color: #09090b;
+  box-shadow: 4px 4px 2px  #facc15;
+  transform: translate(-2px,-2px);
+}
+
+
+#resulta a{
+  display: inline-block;
+  padding:  10px 20px;
+  background-color: #1f1f23;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  border: 2px solid #ff007f;
+  box-shadow: 4px 4px 2px #ff007f;
+  transition: all 0.15s ease;
+
+}
+#resulta a:hover{
+  background-color: #ff007f;
+  color: #09090b;
+  box-shadow: 4px 4px 2px  #facc15;
+  transform: translate(-2px,-2px);
+}
+
+#Populares h2{
+  color: #facc15;
+}
+#Now h2{
+  color: #facc15;
+}
+#Reco h2{
+  color: #facc15;
+}
+#Populares h1{
+  color: #ff007f;
+}
+#Now h1{
+  color: #ff007f;
+}
+#Reco h1{
+  color: #ff007f;
+}
+
+
+#noticias img {
+    width: 100%;
+    max-width: 100vw;
+    height: 350px;        /* Altura fija */
+    object-fit: fill;    /* Recorta la imagen sin aplastarla ni estirarla */
+    object-position: block; 
+    margin: 0;
+    padding: 0 ;
+}
+#vans h3{
+  color: #facc15;
+}

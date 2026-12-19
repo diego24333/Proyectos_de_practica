@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cuestionario</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/pop_punk.css') }}">
+    </head>
+    <body>
+        <h2>{{pregu}}</h2>
+        <form action="/quizz" method="post">
+            <label for="respuesta">Pon tu respuesta</label>
+            <input type="text" id="respuesta" name="respuesta" required>
+            <input type="hidden" name="pregunta" value="{{ pregu }}">
+            <button type="submit">Enviar</button>
+        </form>
+    </body>
+
+</html>

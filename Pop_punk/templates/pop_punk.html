@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pop_punk</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/pop_punk.css') }}">
+        
+    </head>
+    <body>
+        
+        <nav id="indice">
+            <h2>La historia del Pop-Punk</h2>
+            <ul>
+                <li>
+                    <a href="{{ url_for('history') }}">
+                        Historia<br/>
+                    </a>
+                </li>
+                <li>
+                    <a href="{{ url_for('band') }}">
+                        Bandas<br/>
+                    </a>
+                </li>
+               <li>
+                    <a href="{{ url_for('quizz') }}">
+                        Quizz<br/>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <section id="noticias">
+            <img src="{{url_for('static',filename='img/wave-haikei.svg')}}" alt="pop_punk"  >
+            <h1>Actualidad</h1>
+            
+        </section>
+        <nav id="bodega">
+            <section id="vans">
+                <h3>El Vans Warped Tour 2027 tiene cuatro paradas confirmadas.</h3>
+                <img alt="width" width="400px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyrzcHl6XxcReT7JcsoE2Bvhp0KZ9Gw4qMtQeT9af1lA&s=10">
+                
+                <ul>
+                    <li>-Washington D. C.: 19 y 20 de junio</li>
+                    <li>-Long Beach, CA: 24 y 25 de julio (en Shoreline Waterfront)</li>
+                    <li>-Ciudad de México: 11 y 12 de septiembre (en el Autódromo Hermanos Rodríguez)</li>
+                    <li>-Orlando, FL: 13 y 14 de noviembre</li>
+                </ul>
+                <h3>Nuevo ep de Double-xp</h3>
+                <img width="400px" alt="game" src="https://static.wixstatic.com/media/15f3c3_398e0fc2ab0841a6bf9cf7c4aeea34e4~mv2.png/v1/fill/w_336,h_336,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Finalize_Cover_Double_Xp.png">
+                <p>La banda proveniente de Albany, Nueva York,ha sacado "DLC-1", un nuevo ep despues de su exitoso album, "All a"game, con unas vibras muy melancolicas y unas
+                    voces contrapuestas muy buenas.Ya disponible en Spotify, ve a oirlo.
+                </p>
+            </section>
+            
+        </nav>
+        
+        
+        
+
+    </body>
+
+    
+    
+    
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <tittle>La historia de Sega</tittle>
+        <link rel="stylesheet" href="{{ url_for('static', filename='sega_diseño.css') }}">
+    </head>
+    <body>
+        <h1>Una breve historia de: SEGA</h1>
+        
+        <div id="intro">
+            <p>Te cuento la historia de SEGA, la empresa japonesa que fue capaz de hacerle frente a Nintendo.</p>
+            <img width="400px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBPdocAvnmrW-tf27a7mSqc50hVzx3poKaJ503SgHUxkOlupecIoICzoM&s=10"/>
+        </div>
+        <br>
+        <nav id="indice">
+            <h2>Indice de navegacion</h2>
+            <ul>
+                <li>
+                    <a href="#Calculadoras">
+                        Calculadora de fechas<br/>
+                    </a>
+                </li>
+                <li>
+                    <a href="#History">
+                        Historia de la empresa<br/>
+                    </a>
+                </li>
+                <li>
+                    <a href="#games">
+                        Sus mejores juegos<br/>
+                    </a>
+                </li>
+                <li>
+                    <a href="#Curiosity">
+                        Curiosidades de la empresa<br/>
+                    </a>
+                </li>
+                <li>
+                    <a href="#emu">
+                        ¡Juega uno de sus juegos!<br/>
+                    </a>
+                </li>
+                
+            </ul>
+        </nav>
+        <br>
+        <section id="Datico">
+            <form method="get" action="DATO">
+                <button type="submit" name="generar">Genera un dato aleatorio</button>
+            </form>
+            <p>{{ dato}}</p>
+
+        </section>
+        <section id="Calculadoras">
+            <h2>Calcula cuanto ha pasado desde que salieron estas consolas.</h2>
+            <ul>
+                <li>
+                    SG-1000(1983)
+                </li>
+                <li>
+                    Master System / Sega Mark III (1985)
+                </li>
+                <li>
+                    Mega Drive / Sega Genesis (1988)
+                </li>
+                <li>
+                    Game Gear (1990)
+                </li>
+                <li>
+                    Sega Saturn (1994)
+                </li>
+                <li>
+                    Dreamcast (1998)
+                </li>
+            </ul>
+            <h2>Pon la fecha y veras cuanto ha pasado.</h2>
+            <form method="post" action="/Calculadora">
+                <input type="number" name="Resta">
+                <button type="submit">Calcular</button>
+                <h3>{{result}} años</h3>
+            </form>
+
+
+        </section>
+        
+        <section id="History">
+            <article class="article">
+                <h2>Sega, el verdadero rival de Nintendo</h2>
+                <p>Sega es una empresa japonesa de videojuegos con sede en Shinagawa,Tokio.Sus inicios se remontan a la <span class="subrayado">Segunda Guerra Mundial,</span>
+                    creada originalmente para proporcionar maquinas tragamonedas a las bases en Hawai.Al final de la guerra, Sega rapidamente se paso al mercado de 
+                    Arcade. Con una caida del mercado Arcade, en 1982 se incorporó al mercado de videoconsolas con su SG-1000 y luego en 1986 su sucesora, la Master-System, pero lo mejor estaba por venir, en 1989 salio la SEGA mega-drive
+                    o Sega Genesis en America, que inicio un poco mal en Japon, pero cuando llego a USA con un enfoque mas juvenil, dio un golpe fuerte acomodandose con los grandes de la industria, con emblemas como virtua fighter el primer
+                    juego de lucha en 3d, la version sin censura de Mortal Kombat que termino en la creacion de el esrb y Sonic, la leyenda que destrono a Super Mario.Termino vendiendo 30 millones de unidades y su juego mas vendido fue Sonic 
+                    the  Hedgehog con 15 millones de unidades vendidas, parecia que el destino de Sega estaba escrito al exito sin embargo, desde 1994 con la llegada de Sega Saturn y la dura competencia de PlayStation
+                     y Nintendo 64, el panorama se complicó y ni siquiera la recordada Dreamcast logró salvar su etapa como fabricante de consolas. Tras dejar el hardware en 2001, Sega se reinventó como desarrolladora y editora multiplataforma,
+                      superando crisis financieras y apostando por franquicias fuertes como Sonic, Total War, Persona o Yakuza (Like a Dragon). Hoy en día sigue muy viva en la industria, combinando su legado clásico con el desarrollo de juegos 
+                      y el entretenimiento digital.             
+                </p>
+            </article>
+        <section id="games">
+            <article>
+                <h2>Sus mejores franquicias.</h2>
+                <ul>
+                    <li>
+                        <h3>El mas grande, Sonic the Hedgehog:</h3>
+                        <p>La mascota y la Cara de la empresa, un erizo antrofomorfico que puede correr a la velocidad del sonido, que lucha por salvar 
+                            al mundo del DR. Eggman. con una franquicia consolidada de muchos juegos y 2 etapas del personaje que esta en constante evolucion
+                            y una base de fans muy grande, es sin duda uno de los icono del mundo de los videojuegos.Como dato adicional, sonic esta este 2026 
+                            conmemorando 35 años.
+                        </p>
+                        <img width="400px" alt="sonic" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFUB443XQ1D2KUs1IUaoPki3bcEbCwyNVDImHNKKT2cw&s=10"/>
+                    </li>
+                    <li>
+                        <h3>Su mejor RPG</h3>
+                        <p>Persona, su saga estrella de acción y rol (JRPG) ambientada en los bajos fondos de Japón,
+                        famosa por mezclar dramas criminales intensos con minijuegos absurdos, activa desde 2005.</p>
+                        <img width="400px" alt="persona" src="https://gaming-cdn.com/images/news/articles/9096/cover/1000x563/la-saga-persona-ha-vendido-mas-de-23-millones-de-unidades-en-todo-el-mundo-cover6728945ad3d93.jpg"/>
+                    </li>
+                    <li>
+                        <h3>El mejor rol Japones</h3>
+                        <p>Like a dragon es conocida por combinar la vida estudiantil cotidiana con exploración de mazmorras y combates
+                        por turnos con un estilo visual único, activa desde 1996.</p>
+                        <img width="400px" alt="yakuza" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwQADOIxzCdTKp48snOMUHtop5tRll6CHIedDOKwzsMQ&s=10"/>
+                    </li>
+                    <li>
+                        <h3>Su insignia de estrategia</h3>
+                        <p>Total War,su serie referente de estrategia en PC desarrollada por Creative Assembly, célebre por unir la gestión 
+                        de imperios por turnos con batallas masivas en tiempo real, activa desde el año 2000.</p>
+                        <img width="400px" alt="totalwar" src="https://cdn.sega.co.uk/mhc-sega/public/styles/3840/public/content/media/images/raster/totalwar-horizontal-cover.jpg.webp?itok=PLGhWWW6"/>
+                    </li>
+                </ul>
+            </article>
+        </section>
+        <section id="Curiosity">
+            <article>
+                <h2>Curiosidades de la empresa</h2>
+                <h3>Sega y la musica</h3>
+                <p>El juego de Arcade Carnival lanzado en 1980, fue la primera maquina recreativa en  tener musica de fondo continua mediante chip. </p>
+                <h3>Dominio hasta nuestros dias.</h3>
+                <p>En Japón SEGA sigue reinando en el mercado de las recreativas, de las pachinko y de las máquinas UFO Catcher.</p>
+                <h3>Datos de su consola mas vendida.</h3>
+                <p>La mega-drive llego a tener mandos inalambricos. Era posible jugar juegos de Mega Drive online en Japón (y Brasil), ademas  le ganó la batalla de las ventas a Super Nintendo en Norteamérica y Europa</p>
+                <h3>Un dato para la "memoria"</h3>
+                <p>La primera consola fabricada con memoria interna fue SEGA Saturn, saliendo a la venta con aproximadamente un megabyte de memoria</p>
+            </article>
+        </section>
+        <section id="emu">
+            <h2>Juega a Puggsy</h2>
+            <p>Puggsy es un juego de plataformas y puzles de 1993 desarrollado por Traveller's Tales y publicado por Psygnosis . Fue lanzado para las consolas Mega Drive y Mega-CD , así como para el ordenador doméstico Amiga ,
+                 en octubre de 1993 en Europa y en Norteamérica el 6 de enero de 1994. El juego iba a ser lanzado para Super Nintendo Entertainment System , pero la versión fue cancelada. [ 3 ] El juego gira en torno al personaje 
+                 principal Puggsy, un alienígena naranja parecido a un saltador espacial que aterrizó su nave espacial en El Planeta, con la intención de regresar a casa hasta que su nave espacial fue robada por los mapaches nativos del planeta.</p>
+                 
+            <h2>Controles</h2>
+            <ul>
+                <li>Enter:Start</li>
+                <li>Z:Salto</li>
+                <li>X:Tomar objeto/Disparar</li>
+                <li>Flecha derecha:Moverse a la derecha</li>
+                <li>Flecha Izquierda:Moverse a la izquierda</li>
+
+            </ul>
+        <iframe src="https://megadrive-emulator.com/game/?game=Puggsy_JUE_R-USA.bin" width="780" height="600"></iframe>
+        </section>
+        
+    </body>
+</html>

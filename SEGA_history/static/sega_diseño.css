@@ -1,0 +1,101 @@
+body{
+    background-color: #4678f7;
+    color:#e8f0fe;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size:13px
+    
+    
+}
+.subrayado{
+    text-decoration: underline;
+}
+#intro{
+    font-size: 15px;
+    color:rgb(255, 255, 255);
+    border: 2px solid #2a6eff; /* grosor, estilo y color */
+    padding: 16px;            /* espacio entre el borde y el texto */
+    border-radius: 8px;       /* esquinas redondeadas (opcional) */
+    background-color: #10257e
+}
+#indice{
+    font-size: 14px;
+    border: 3px solid #2a6eff;
+    background-color: rgb(46, 130, 199);
+    
+    width: 260px;
+    padding: 16px
+}
+#History article h2{
+    color:#ffffff;
+}
+
+
+
+#History{
+    border: 3px solid #2a6eff;
+    background-color: #0c1b54;
+}
+#games article h2{
+    color:#ad0606;
+}
+#Curiosity article  h3{
+    color:#ff0000
+}
+#games{
+    border:3px solid #2a6eff ;
+    background-color: #0c1b54;
+}
+#emu h2{
+    color:#e2be1a;
+
+}
+#emu{
+    color: #cee21a;
+}
+html {
+  scroll-behavior: smooth;
+}
+#Quiz{
+    font-size: 15px;
+    border: #0c1b54;
+    background-color: rgb(93, 93, 255);
+    width: 300px;
+    padding: 16px
+}
+#Datico{
+    color: #cee21a;
+    font-size: 20px;
+}
+#Calculadoras h3{
+    color: #43ff2a;
+    font-size: 20px;
+}
+#Calculadoras{
+    font-size: 15px;
+    border: #0c1b54;
+    background-color: rgb(93, 93, 255);
+    width: 450px;
+    padding: 16px
+
+}
+#Calculadoras  h2{
+    color: #000;
+}
+
+#indice a{
+  display: inline-block;
+  padding:  10px 20px;
+  background-color: #0000ff;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  border: 2px solid #0066ff;
+  box-shadow: 4px 4px 2px #0044ff;
+  transition: all 0.15s ease;
+}
+#indice a:hover{
+  background-color: #001cbd;
+  color: #09090b;
+  box-shadow: 4px 4px 2px  #ff0000;
+  transform: translate(-2px,-2px);
+}
